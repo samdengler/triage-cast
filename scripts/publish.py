@@ -85,6 +85,8 @@ def main():
 <description>{escape(SHOW_DESC)}</description>
 <language>en-us</language>
 <itunes:author>Sam Dengler</itunes:author>
+<itunes:image href="{BASE}/cover.jpg"/>
+<image><url>{BASE}/cover.jpg</url><title>{escape(SHOW_TITLE)}</title><link>{BASE}/</link></image>
 <itunes:explicit>false</itunes:explicit>
 <itunes:block>Yes</itunes:block>
 {items}</channel>
