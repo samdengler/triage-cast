@@ -19,8 +19,8 @@ from xml.sax.saxutils import escape
 TOKEN = "988835888871da572086d593f7dc2af8"
 BASE = f"https://samdengler.github.io/triage-cast/{TOKEN}"
 KEEP_DAYS = 30
-SHOW_TITLE = "Sam's Reading Triage"
-SHOW_DESC = "Daily audio brief of Sam's reading triage.  Public article summaries only."
+SHOW_TITLE = "The Daily Dengler"
+SHOW_DESC = "Sam's daily reading brief.  Public article summaries only."
 
 root = TOKEN
 eps_dir = os.path.join(root, "episodes")

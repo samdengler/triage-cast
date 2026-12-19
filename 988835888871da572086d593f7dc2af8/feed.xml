@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
-<title>Sam's Reading Triage</title>
+<title>The Daily Dengler</title>
 <link>https://samdengler.github.io/triage-cast/988835888871da572086d593f7dc2af8/</link>
-<description>Daily audio brief of Sam's reading triage.  Public article summaries only.</description>
+<description>Sam's daily reading brief.  Public article summaries only.</description>
 <language>en-us</language>
 <itunes:author>Sam Dengler</itunes:author>
 <itunes:explicit>false</itunes:explicit>
