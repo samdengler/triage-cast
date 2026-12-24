@@ -11,6 +11,14 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>The Daily Dengler, December 24, 2026</title>
+<guid isPermaLink="false">triage-2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 12:15:08 +0000</pubDate>
+<enclosure url="https://samdengler.github.io/triage-cast/988835888871da572086d593f7dc2af8/episodes/2026-12-24-reading-triage.mp3" length="3109661" type="audio/mpeg"/>
+<itunes:duration>259</itunes:duration>
+<description>Oxide's RFD 801 on reviewing AI-written code, Restate's durable harness for AI agents, and an AI-written Lean proof of the 5 epsilon colour theorem.</description>
+</item>
+<item>
 <title>The Daily Dengler, December 23, 2026</title>
 <guid isPermaLink="false">triage-2026-12-23</guid>
 <pubDate>Wed, 23 Dec 2026 12:17:12 +0000</pubDate>
