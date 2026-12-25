@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "The Daily Dengler, December 25, 2026",
+    "description": "A golden library for mathematics built with AI agents, REFLEX proofs for production Rust systems, and Doppio, a Lean proof checker optimized under machine-checked proofs.",
+    "file": "2026-12-25-reading-triage.mp3",
+    "bytes": 3298683,
+    "seconds": 274,
+    "published": "Fri, 25 Dec 2026 12:14:49 +0000"
+  },
+  {
     "date": "2026-12-24",
     "title": "The Daily Dengler, December 24, 2026",
     "description": "Oxide's RFD 801 on reviewing AI-written code, Restate's durable harness for AI agents, and an AI-written Lean proof of the 5 epsilon colour theorem.",
