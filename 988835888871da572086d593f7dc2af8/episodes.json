@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "The Daily Dengler, December 27, 2026",
+    "description": "Two papers on formal verification: a study showing that the CSLib Lean library sharply raises AI agents' proof success, and Duckki Oe's analysis of the Rattle language in Lean.",
+    "file": "2026-12-27-reading-triage.mp3",
+    "bytes": 3283323,
+    "seconds": 273,
+    "published": "Sun, 27 Dec 2026 12:14:52 +0000"
+  },
+  {
     "date": "2026-12-25",
     "title": "The Daily Dengler, December 25, 2026",
     "description": "A golden library for mathematics built with AI agents, REFLEX proofs for production Rust systems, and Doppio, a Lean proof checker optimized under machine-checked proofs.",
