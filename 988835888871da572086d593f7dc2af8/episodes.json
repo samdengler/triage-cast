@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "The Daily Dengler, December 28, 2026",
+    "description": "Boris Cherny's prompt that turns past bugs into new CI checks, a one-screen dashboard for coding agents in Rex, and Wired on Claude's phone widgets.",
+    "file": "2026-12-28-reading-triage.mp3",
+    "bytes": 2908727,
+    "seconds": 242,
+    "published": "Mon, 28 Dec 2026 12:20:25 +0000"
+  },
+  {
     "date": "2026-12-27",
     "title": "The Daily Dengler, December 27, 2026",
     "description": "Two papers on formal verification: a study showing that the CSLib Lean library sharply raises AI agents' proof success, and Duckki Oe's analysis of the Rattle language in Lean.",
