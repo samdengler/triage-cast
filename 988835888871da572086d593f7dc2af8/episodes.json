@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "The Daily Dengler, December 29, 2026",
+    "description": "Two pieces by Paul Butcher on formal verification with Lean: a guide to writing strong propositions, and the case for Proof, Not Tests.",
+    "file": "2026-12-29-reading-triage.mp3",
+    "bytes": 3120946,
+    "seconds": 260,
+    "published": "Tue, 29 Dec 2026 12:15:07 +0000"
+  },
+  {
     "date": "2026-12-28",
     "title": "The Daily Dengler, December 28, 2026",
     "description": "Boris Cherny's prompt that turns past bugs into new CI checks, a one-screen dashboard for coding agents in Rex, and Wired on Claude's phone widgets.",
