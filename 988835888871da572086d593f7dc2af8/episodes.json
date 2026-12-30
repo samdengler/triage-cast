@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "The Daily Dengler, December 30, 2026",
+    "description": "Adam Chlipala's Prove Responsibly in 2027 on judging a formal proof by its main theorem, and a look at credsd for keeping AWS credentials away from local AI agents.",
+    "file": "2026-12-30-reading-triage.mp3",
+    "bytes": 3010918,
+    "seconds": 250,
+    "published": "Wed, 30 Dec 2026 12:20:15 +0000"
+  },
+  {
     "date": "2026-12-29",
     "title": "The Daily Dengler, December 29, 2026",
     "description": "Two pieces by Paul Butcher on formal verification with Lean: a guide to writing strong propositions, and the case for Proof, Not Tests.",

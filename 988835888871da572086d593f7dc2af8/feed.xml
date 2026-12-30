@@ -11,6 +11,14 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>The Daily Dengler, December 30, 2026</title>
+<guid isPermaLink="false">triage-2026-12-30</guid>
+<pubDate>Wed, 30 Dec 2026 12:20:15 +0000</pubDate>
+<enclosure url="https://samdengler.github.io/triage-cast/988835888871da572086d593f7dc2af8/episodes/2026-12-30-reading-triage.mp3" length="3010918" type="audio/mpeg"/>
+<itunes:duration>250</itunes:duration>
+<description>Adam Chlipala's Prove Responsibly in 2027 on judging a formal proof by its main theorem, and a look at credsd for keeping AWS credentials away from local AI agents.</description>
+</item>
+<item>
 <title>The Daily Dengler, December 29, 2026</title>
 <guid isPermaLink="false">triage-2026-12-29</guid>
 <pubDate>Tue, 29 Dec 2026 12:15:07 +0000</pubDate>
