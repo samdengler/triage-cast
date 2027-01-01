@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "The Daily Dengler, January 1, 2027",
+    "description": "A look at a Scidonia post on what equality means in the Lean proof assistant, and why quotient types can stop proofs from computing.",
+    "file": "2027-01-01-reading-triage.mp3",
+    "bytes": 2642278,
+    "seconds": 220,
+    "published": "Fri, 01 Jan 2027 12:15:07 +0000"
+  },
+  {
     "date": "2026-12-30",
     "title": "The Daily Dengler, December 30, 2026",
     "description": "Adam Chlipala's Prove Responsibly in 2027 on judging a formal proof by its main theorem, and a look at credsd for keeping AWS credentials away from local AI agents.",
