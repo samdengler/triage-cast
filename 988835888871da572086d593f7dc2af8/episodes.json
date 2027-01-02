@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "The Daily Dengler, January 2, 2027",
+    "description": "A look at lean-anything, a tool where an AI agent ports code from Python, Go and other languages into Lean, and why a port that passes every check still needs a human read.",
+    "file": "2027-01-02-reading-triage.mp3",
+    "bytes": 2662654,
+    "seconds": 221,
+    "published": "Sat, 02 Jan 2027 12:14:36 +0000"
+  },
+  {
     "date": "2027-01-01",
     "title": "The Daily Dengler, January 1, 2027",
     "description": "A look at a Scidonia post on what equality means in the Lean proof assistant, and why quotient types can stop proofs from computing.",
